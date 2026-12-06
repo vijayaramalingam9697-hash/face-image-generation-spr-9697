@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.h5
+.ipynb_checkpoints/
+tfds_data/
+outputs/
+generated_faces.png
+
